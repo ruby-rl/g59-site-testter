@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DROP MERCH</title>
+<meta name="description" content="if you have good pics of any merch im missing dm me on instagram🖤">
+<meta property="og:title" content="DROP MERCH">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#0e0e0e;--fg:#f2f2f2;--muted:#9a9a9a;--line:#2a2a2a}
+@media (prefers-color-scheme:light){:root{--bg:#fff;--fg:#111;--muted:#555;--line:#ddd}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:inherit}
+header{border-bottom:1px solid var(--line)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:center}
+nav a{display:block;padding:12px 4px;text-decoration:none;color:var(--muted)}
+nav a:hover,nav a:focus-visible{color:var(--fg);text-decoration:underline}
+nav a[aria-current]{color:var(--fg);font-weight:600}
+main{padding:32px 0 64px}
+h1{font-size:clamp(1.8rem,6vw,3rem);margin:0 0 12px;text-align:center}
+.top{text-align:center}
+.top p{margin:8px 0}
+.ig{display:inline-grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;margin:8px 0}
+.ig:hover{border-color:var(--fg)}
+.ig svg{width:22px;height:22px;fill:currentColor}
+#list{list-style:none;margin:28px 0 0;padding:0;columns:1;column-gap:32px}
+@media (min-width:760px){#list{columns:2}}
+#list li{break-inside:avoid;padding:5px 0}
+#list a{text-decoration:none}
+#list a:hover,#list a:focus-visible{text-decoration:underline}
+section{margin-top:56px;border-top:1px solid var(--line);padding-top:20px}
+section h2{margin:0;font-size:clamp(1.2rem,4vw,1.6rem);overflow-wrap:anywhere}
+section h2 a{text-decoration:none}
+.date{color:var(--muted);margin:4px 0 12px}
+.frame{position:relative;border:1px solid var(--line);background:var(--line)}
+iframe{display:block;width:100%;height:60vh;min-height:420px;max-height:700px;border:0;background:var(--bg)}
+.open{display:inline-block;margin-top:8px;color:var(--muted);font-size:.9rem}
+.up{position:fixed;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--fg);font-size:20px;cursor:pointer;display:none}
+.up.show{display:block}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap"><nav aria-label="Sections"><ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="drop.html" aria-current="page">Drop Merch</a></li>
+    <li><a href="tour.html">Tour Merch</a></li>
+    <li><a href="collab.html">Collab Merch</a></li>
+    <li><a href="sample.html">Sample Merch</a></li>
+    <li><a href="employee.html">Employee Merch</a></li>
+    <li><a href="media.html">Physical Media - Lyric Books - Magazines</a></li>
+  </ul></nav></div>
+</header>
+
+<main class="wrap">
+  <h1>DROP MERCH</h1>
+  <div class="top">
+    <p><a href="index.html">back to home</a></p>
+    <a class="ig" href="https://www.instagram.com/blanco_reatardo59/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zM17.3 5.5a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4zM7.5 2h9A5.5 5.5 0 0122 7.5v9a5.5 5.5 0 01-5.5 5.5h-9A5.5 5.5 0 012 16.5v-9A5.5 5.5 0 017.5 2zm0 1.8A3.7 3.7 0 003.8 7.5v9a3.7 3.7 0 003.7 3.7h9a3.7 3.7 0 003.7-3.7v-9a3.7 3.7 0 00-3.7-3.7z"/></svg></a>
+    <p>if you have good pics of any merch im missing dm me on instagram🖤</p>
+    <p>click any of these drops on the list below to go to the specific drop you want or just scroll past it and browse</p>
+  </div>
+  <ul id="list"></ul>
+  <div id="drops"></div>
+</main>
+<button class="up" id="up" aria-label="Back to top">↑</button>
+
+<script>
+/* title | date | Google Drive folder id | (optional) 0 = not in the jump list */
+var DATA=`G59 2026 SPRING SUMMER COLLECTION ✓|7-24-2026|1nkLzxFY6okkxckTDxGthGAPIgYouiVe8
+G59 2026 ESSENTIALS ✓|5-9-2026|1W9NmKCnl3m_disQMrVtx-XKvo9T12QrY
+G59 2026 CORE COLLECTION✓|5-9-2026|19gI0NHaqhVbuGmSUOUuRjgIWmrWJjFnK
+GREY*59 WINTER COLLECTION x ASSPIZZA COLLAB ✓|2-27-2026|1xKd-zJMN_qU_yjVAwi5fz1g2LYXjUkbp
+thy will be done collection ✓|1-9-2026|1b5fyNwH6RZcMKq3lFJOSjot6WHOZDEI1
+xmas music drop ✓|12-25-2025|1Zm7jKbNSBDyt5Qe0YK8_CoZmgA9zC6_G
+Thy Kingdom Come-DUCKBOY-LONELYBOY|9-13-2025|1AHplgCZzFLBglUMrgg0rVMYPVWeGrRJE
+2025 Spring-Summer Drop|7-19-2025|1CBCv5lbHMp0ZxFMJXVDkvwLmu_C7EjBz
+2025 5/9 Day|5-9-2025|15-v_8b7PycUzVTA0Cc-kwO_UOeSDM2Rj
+When Hell Freezes Over|1-24-2025|1g7Nkdc_O_24yRnxWQvO6yH_MjmpxwjAW
+Christmas Drop ✓|12-13-2024|1ykWVti0ospebucPxUf10906Y_J2twM4U
+2024 Fall-Winter Drop|10-18-2024|16khi2UOsWP5i8Wi4kLU3omHoMvLiXuGq
+We're Sorry You Didn't Get a Lyric Book ✓|9-7-2024|1lujK7hZglHp7SGldg-xV_Y_n8rbQX0zj
+DuckBoy - LonelyBoy - New World Depression Lyric Book|8-23-2024|1CgZS0-_fYoFnMmSVsTredSU8ySovgqLu
+New World Depression|6-21-2024|11CJGf4Q2GuzQ5laJiFBvIRdf_8It9s5Q
+2024 5/9 Day ✓|5-9-2024|14qFFGR7VZtckZw73_h6mwpt0RdHpP9aD
+2023 Fall-Winter Drop|12-22-2023|1-SYRflesLacjLYEuHs9ZR5ibBubaT9xU
+Razor V|10-6-2023|1sd2OwoVtNSN4U2AWbXiIQG4sHCmHHhdJ
+2023 Spring-Summer Drop|7-28-2023|1RzeMhYkXIdOrqy0BOmcbmXhxJMHiX5c3
+Yin Yang Tapes|6-14-2023|1kZ_l7ny6qgczMY3yeNR_reSjtd9bjMvB
+2023 5/9 Day|5-9-2023|15UMLijRao347P_M28t4JboWfrXy-UbRA
+DirtiestNastiestShameless|3-11-2023|18KSUVBchh6jKg2JeKufYYbHya5r_X8bG
+2022 Fall-Winter Drop|12-9-2022|105LO_7Mq_LngHeMd3nSq-OgXI4iKlfaV
+G59 RECORDS MOVIE NIGHT CAPSULE ✓|10-29-2022|1FSkdv2heYSz5J1luB7nQcR25N6oAILYJ
+SING ME A LULLABY, MY SWEET TEMPTATION COLLECTION|8-5-2022|15Rq74PlWW2TwnBm8W7CEzNsUJVS-aswS
+G59 SUMMER CAPSULE ✓|7-15-2022|1Yjsb_dzwmSWuT3BQ3Ptf7gejrnacJw7V
+2022 5/9 day ✓|5-9-2022|1YM3ya43SKyajhGwSzgBUV3JR0F4bLqYV
+Sport Collection|2-5-2022|1YWHn3atxzqcl-m04H-gNdTwpBQnVOp1N
+2022 Black Friday|date unknown|1F8fcce8O4oBne3k039gTJjBnat3k_Q93
+Long Term Effects of Suffering|8-20-2021|1MzE9c5SHsSr6cvU7EL0RhZiOcSjafsrk
+2021 5/9 Day ✓|5-9-2021|1yW_vnn2b768jhyGvfPfybdsMBkEe3wZe
+4/20 day drop ✓|4-20-2021|1BXOEquMFbwqwOTDFPWy1-ecmCayrqKMh
+Agenda 2059|3-19-2021|1bGVCXjBMkBH2sWnTScncyIw0G7uBIyUq
+Made in Chaos|9-11-2020|1LqBy4X-r0bWN_hvQ8d0XBDWib0jo6akK
+2020 5/9 Day ✓|5-9-2020|1qsAZ12lKm72oRHxeQBJpjp-2OAo6Im1t
+STOP STARING AT THE SHADOWS COLLECTION|2-21-2020|1za1gKERKNDb1TGmeboV7mTMzJGVqciEz
+THE HOOLIGAN COLLECTION|1-31-2020|1GEuP5p94fOGVCmD8y-4MFDWvKxuHzk95
+<2015 COLLECTION ✓|8-2-2019|17psPuD0ZoI6OOYDhraop0mrFGBDD7n81
+LIVE FAST, DIE WHENEVER CAPSULE ✓|6-8-2019|1U7i0WFCneZFgDmQ3w6RBL-YtR09MGYCF|0
+"SEARCH & SEIZURE" COLLECTION ✓|4-13-2019|1f2qRshwJUOWl7ZV5Bcff0hNdkqJgyjCO
+G59 MYSTERY BOXES - FILLED WITH TOUR MERCH, SAMPLES AND PAST SEASON PRODUCT|9-23-2018|1lKMH2i8kEJuVr0xXppaFJ_vutSafiMVn
+PAINT THE WORLD GREY COLLECTION|8-27-2018|1B1UyTjvYZ8YuTsennHAkhk0SdDzHDIxh
+“I WANT TO DIE IN NEW ORLEANS” MUSIC DROP ✓|8-2-2018|1nGvECjslj8UEC5k9vWSHCsmJi9cd3zgd
+“I WANT TO DIE IN NEW ORLEANS” CAPSULE COLLECTION|8-2-2018|1L-lucGVzWCpLCMMyCp9VesEMKWeOgd64
+2018 5/9 Day ✓|5-9-2018|1YiycyAYFy9z16sI5LDVzqiI5bXxQWNha
+"BORED OF TERROR" COLLECTION|4-18-2018|1IexdLgZhb6UZnytrz7mOr-JrOsHDjV6d
+Fire and Fury|1-13-2018|1L4chitQnQswC5rczie5ssj1A5eLxX_m1
+HALLOWEEN RELEASE ✓|10-31-2017|1cnJtSuddgiCBTCvj8h1D2hFnhzj4VkDH
+Kill Yourself Part II ✓|9-17-2017|1NuVZS19V85iyI_WxhirgYHsaijB9Yz_J
+G59 Back to School ✓|8-15-2017|1K98P0nR1GaM0W7buE6L2udhH2tgEpulf
+I NO LONGER FEAR THE RAZOR (III) & DIRTIERNASTIER$UICIDE LYRIC BOOKS ✓|7-4-2017|1fLokyotIuzbAfKk7OLLaN9qvkXI37kvB
+Kill Yourself Part I|6-14-2017|1dgtfANrtKX4gKjY2xpxBFjiMMwC4uR7l
+DIRTIERNASTIER$UICIDE ✓|3-7-2017|16eqZxPTknNEeZjH-fg-mR1Y1uxsduo8U
+ETERNAL GREY LYRIC BOOKS (hardcover) ONLY 300 MADE ✓|2-20-2017|1ULIxVZvhg_ZY_ctyY5mE2Ff42ONSegxj
+I No Longer Fear the Razor Guarding My Heel III ✓|1-31-2017|1e6pEXOdc5VdbWYFaGMD68ivKSI4qWYZp
+Leftover From ETERNAL GREY tour ✓|11-25-2016|1uA_gfvaR1JoMjCOtNveeYBZLJcf7A5mm
+ETERNAL GREY cassette drop ✓|10-19-2016|19WrlOCcWovxgnnSF38PCNgsoSEbUU2UE
+$12 Tees ✓|10-5-2016|1a6Gcxjrd3soPB8AChoDh6Jthss8Sh2Bs
+DO NOT EMAIL G59RECORDS@GMAIL.COM ✓|10-3-2016|19Pyt0LaHEqj5EJPoBKORaWrQrUttStZD
+Now the Moon's Rising ✓|9-12-2016|1g4AZaVmFxNwkiECt42nwnEMNI8o8fK1P
+Champion of Death ✓|7-28-2016|1mfNTmOSWnmvOFGAxq1eZ4ckfbmElo0c5
+$B DUNK LINE|6-24-2016|1I62v_F7a02oX9wUAv8AWPEseezJ2ofXx
+Leftover from DIRTYNASTY$UICIDE Tour ✓|4-21-2016|10IVEnc2GLP4j8i7kkMXwhz8Iumw70zlE
+Leftover from $outh$ide$uicide Tour ✓|3-30-2016|1IUJKnHF61Qwj9ppTmmCr2C9DmQZYbHwk
+FUCK BITCHES, GET DEATH drop ✓|1-29-2016|1hWqKOh5bT4DJmTjgAu2zvzliURBScCjR
+BLACK FRIDAY SALE|11-27-2015|1BBZ0c_v8jA5uGXGViv4XLzqQKx3xzkCJ
+unknown name of drop ✓|11-16-2015|1Pz_xRPMrBcQb8YCz6jXx9HpvoFOrfTjr
+unknown name of drop ✓|11-3-2015|1lMgP8qz6qxe7yTrdMXyQ3N2RQsZBLuRm
+FIVE NINE Shirt Restock ✓|9-10-2015|11CWRLsVvfatJoeLFJt3ztEiqqHSS48r7
+unknown name of drop ✓|7-20-2015|1bCirsCool5I3FKms_66T1VtjDkGi8DUE
+Chopper City Hat ✓|5-6-2015|1hyaA-tHMXAkX0w7nsfpPNiF4IeNjZh3z
+NOOSE JERSEY TEE ✓ (VERY RARE!)|3-25-2015|1j-bAlQoPYOgVTYgZAyDjDelZDAAb9y8_
+g59 lever action tee ✓ (EXTREMELY RARE!) NOT FOR PUBLIC|??-??-2015|1PF6QX12ukD3WFq3lZ2xkNemysGzrcXAz
+KILL YOURSELF LONG SLEEVE ✓ (VERY RARE!)|12-2-2014|1T1RMW94AnUT5GUCLYxHEm74uWoSOZyqb
+OMEGA WAVES TANK TOP ✓ (EXTREMELY RARE!)|7-9-2014|1zQYvVyO7UuP7wGDhPXxwFyUiTIPUNsMh
+OMEGA WAVES TEES (EXTREMELY RARE!)|7-7-2014|15fkkKcEF1wDELvIh0IGYJWuXVvpSliVx
+g59 website creation ✓|5-13-2014|1nzd0XkLtHfC7gHhNBuOZbA7sXGgofdgu
+friends and family G59 bday bash (EXTREMELY RARE!) NOT FOR PUBLIC|4-18-2014|1_clwk9ZM542GP-Nr8Hh2qmn6oRJtpRt5`;
+
+(function(){
+  var list=document.getElementById('list'),drops=document.getElementById('drops');
+  DATA.split('\n').forEach(function(line,i){
+    var p=line.split('|'),title=p[0],date=p[1],id=p[2],inList=p[3]!=='0',aid='d'+(i+1);
+    if(inList){
+      var li=document.createElement('li'),a=document.createElement('a');
+      a.href='#'+aid;a.textContent=title;li.appendChild(a);list.appendChild(li);
+    }
+    var s=document.createElement('section');s.id=aid;
+    var h=document.createElement('h2');h.textContent=title;
+    var d=document.createElement('p');d.className='date';d.textContent=date;
+    var f=document.createElement('div');f.className='frame';
+    var ifr=document.createElement('iframe');
+    ifr.title=title;ifr.loading='lazy';
+    ifr.dataset.src='https://drive.google.com/embeddedfolderview?id='+id+'#grid';
+    f.appendChild(ifr);
+    var o=document.createElement('a');o.className='open';o.target='_blank';o.rel='noopener';
+    o.href='https://drive.google.com/drive/folders/'+id;o.textContent='open folder in Drive';
+    s.appendChild(h);s.appendChild(d);s.appendChild(f);s.appendChild(o);drops.appendChild(s);
+  });
+
+  /* Lazy loading: a folder embed loads only when it is within ~1 screen of the viewport. */
+  var frames=[].slice.call(document.querySelectorAll('iframe[data-src]'));
+  function load(el){el.src=el.dataset.src;el.removeAttribute('data-src')}
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){load(e.target);io.unobserve(e.target)}});
+    },{rootMargin:'800px 0px'});
+    frames.forEach(function(f){io.observe(f)});
+  }else{frames.forEach(load)}
+
+  var up=document.getElementById('up');
+  window.addEventListener('scroll',function(){up.classList.toggle('show',window.scrollY>800)},{passive:true});
+  up.addEventListener('click',function(){window.scrollTo({top:0})});
+})();
+</script>
+</body>
+</html>

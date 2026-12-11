@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOUR MERCH</title>
+<meta name="description" content="if you have good pics of any merch im missing dm me on instagram🖤">
+<meta property="og:title" content="TOUR MERCH">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#0e0e0e;--fg:#f2f2f2;--muted:#9a9a9a;--line:#2a2a2a}
+@media (prefers-color-scheme:light){:root{--bg:#fff;--fg:#111;--muted:#555;--line:#ddd}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:inherit}
+header{border-bottom:1px solid var(--line)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:center}
+nav a{display:block;padding:12px 4px;text-decoration:none;color:var(--muted)}
+nav a:hover,nav a:focus-visible{color:var(--fg);text-decoration:underline}
+nav a[aria-current]{color:var(--fg);font-weight:600}
+main{padding:32px 0 64px}
+h1{font-size:clamp(1.8rem,6vw,3rem);margin:0 0 12px;text-align:center}
+.top{text-align:center}
+.top p{margin:8px 0}
+.ig{display:inline-grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;margin:8px 0}
+.ig:hover{border-color:var(--fg)}
+.ig svg{width:22px;height:22px;fill:currentColor}
+#list{list-style:none;margin:28px 0 0;padding:0;columns:1;column-gap:32px}
+@media (min-width:760px){#list{columns:2}}
+#list li{break-inside:avoid;padding:5px 0}
+#list a{text-decoration:none}
+#list a:hover,#list a:focus-visible{text-decoration:underline}
+section{margin-top:56px;border-top:1px solid var(--line);padding-top:20px}
+section h2{margin:0;font-size:clamp(1.2rem,4vw,1.6rem);overflow-wrap:anywhere}
+section h2 a{text-decoration:none}
+.date{color:var(--muted);margin:4px 0 12px}
+.frame{position:relative;border:1px solid var(--line);background:var(--line)}
+iframe{display:block;width:100%;height:60vh;min-height:420px;max-height:700px;border:0;background:var(--bg)}
+.open{display:inline-block;margin-top:8px;color:var(--muted);font-size:.9rem}
+.up{position:fixed;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--fg);font-size:20px;cursor:pointer;display:none}
+.up.show{display:block}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap"><nav aria-label="Sections"><ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="drop.html">Drop Merch</a></li>
+    <li><a href="tour.html" aria-current="page">Tour Merch</a></li>
+    <li><a href="collab.html">Collab Merch</a></li>
+    <li><a href="sample.html">Sample Merch</a></li>
+    <li><a href="employee.html">Employee Merch</a></li>
+    <li><a href="media.html">Physical Media - Lyric Books - Magazines</a></li>
+  </ul></nav></div>
+</header>
+
+<main class="wrap">
+  <h1>TOUR MERCH</h1>
+  <div class="top">
+    <p><a href="index.html">back to home</a></p>
+    <a class="ig" href="https://www.instagram.com/blanco_reatardo59/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zM17.3 5.5a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4zM7.5 2h9A5.5 5.5 0 0122 7.5v9a5.5 5.5 0 01-5.5 5.5h-9A5.5 5.5 0 012 16.5v-9A5.5 5.5 0 017.5 2zm0 1.8A3.7 3.7 0 003.8 7.5v9a3.7 3.7 0 003.7 3.7h9a3.7 3.7 0 003.7-3.7v-9a3.7 3.7 0 00-3.7-3.7z"/></svg></a>
+    <p>if you have good pics of any merch im missing dm me on instagram🖤</p>
+    <p>click any of these drops on the list below to go to the specific drop you want or just scroll past it and browse</p>
+  </div>
+  <ul id="list"></ul>
+  <div id="drops"></div>
+</main>
+<button class="up" id="up" aria-label="Back to top">↑</button>
+
+<script>
+/* title | date | Google Drive folder id | (optional) 0 = not in the jump list */
+var DATA=`2026 greyday NA|8-29-2026 to 10-20-2026|1F6ny7zeUgQcyppaLyOICGEvi4qdyFR0h
+2025 greyday NA|8-5-2025 to 10-11-2025|19QySPG2pTyCHeiKMwt4X_Cap6Z4Aemjz
+2024 greyday NA|8-7-2024 to 10-11-2024|1zsPQz5kuylXffTuFGCYObx1TB9EoirUe
+2024 greyday NZ+AUS|3-23-2024 to 3-30-2024|1AzMtpcHqdBWQaGvQ8A7x67URiAGnh1T9
+2023 greyday NA|8-25-2023 to 10-31-2023|14zoyCZ0F3JxsPXV7ucoZVtalOGstpqZb
+2023 greyday EU|3-6-2023 to 3-26-2023|1uPBXkeP_KIioCjkK2XeOozFmbqIu6dbv
+2022 greyday NA|8-2-2022 to 10-21-2022|1rgajoY45h-fd0rWJxBAt-LPMPcc62ur2
+2021 greyday NA|9-25-2021 to 11-16-2021|1IwZrAum8ptk44V9zkvMVP2IP48pEyNth
+2019 the end is near tour NA|10-8-2019 to 10-15-2019|1obeCLhK5HH3U6NhTNqKni9MpU8nDn0HE
+2019 greyday NA|7-24-2019 to 8-23-2019|1oWNsi-D_LR6DKhOykfonfIc6AJTTVnJC
+2019 $uicideboy$ EUROPE TOUR|6-30-2019 to 7-21-2019|1POALgc_K5VHne_oNxvaorQNvNfoO0zro
+2019 i want to die in new orleans AUS+NZ|1-2-2019 to 1-13-2019|1RUueXhcMWhcW54DYbuUkJVhYYvgdruXD
+2018 i want to die in new orleans tour and popups NA+EU|8-16-2018 to 9-20-2018|14RSiIzDZ59h-zB52ynx4spF_V4xHVA-Z
+2018 rolling loud Miami gardens FL|5-11-2018 to 5-13-2018|1h4xNgW75M1WLFDWw-6bySL9-6-VfKJ5i
+2018 PRE-WORLD WAR III TOUR EU|1-14-2018 to 2-27-2018|1WlpAkcSIESjSrxk0l_FWNI0FWLdJt686
+2017 GLOBAL EPIDEMIC TOUR WORLDWIDE|4-27-2017 to 12-13-2017|1GOmvbi9bZvrKQasuWPDtRo8rKoDm4oNa
+2017 buku festival New Orleans, LA|3-10-2017 to 3-11-2017|1GAD7FZqO05yVvf8UaEgqMRVpLK1q9aT0
+2016 eternal grey tour NA|10-26-2016 to 11-17-2016|1o4iby6kxvkuR2mIo5yxH214ZdnHgcdR2
+2016 RUSSIA & BELARUS TOUR RUS+BEL|5-13-2016 to 5-15-2016|1c_rnWWl2YfpDjoTCVl3mmL5Dq7EyyEoB
+2016 DIRTYNASTY$UICIDE tour NA|4-13-2016 to 4-17-2016|1yGAzvF-pBUNimUaWDHlh7DvtvpO4hgUn
+2016 $outh$ide$uicide tour NA|2-17-2016 to 3-25-2016|1wmNHdNDJybP62EWxWTojb-C1BNeSSBaL
+2015 A BUFFET BOYS SUICIDE TOUR NA|12-8-2015 to 12-9-2015|1rZK88SAZx-CMWDGqilRYwS7gghYm3-F0
+2015 GRAYSCALE TOUR NA|11-19-2015 to 12-5-2015|1zvNsvbAEEHLSa4I4rtaYZUAnTAHSAWUw
+2015 God of Hu$tle tour TEXAS USA|8-11-2015 to 8-13-2015|1fZ8pLZ63xIQQBA3uphbPJXAXPTls6gHs
+2014-2015 yung smokey tour NA|12-27-2014 to 1-17-2015|1Au0tlnnXS1Ih1R2aYiSmuufJTRNK7R5y
+2014 seshollowaterboyz show LA House Of Blues|12-3-2014|1KVZHm_qaHVStuAMMO6oHVJPElx7ZP_Qt
+2014 unknown live shows NA|3-5-2014 to 5-28-2014|1egT-6e5LcTOoRAyq-B2Sw1RJiRzrtpqw`;
+
+(function(){
+  var list=document.getElementById('list'),drops=document.getElementById('drops');
+  DATA.split('\n').forEach(function(line,i){
+    var p=line.split('|'),title=p[0],date=p[1],id=p[2],inList=p[3]!=='0',aid='d'+(i+1);
+    if(inList){
+      var li=document.createElement('li'),a=document.createElement('a');
+      a.href='#'+aid;a.textContent=title;li.appendChild(a);list.appendChild(li);
+    }
+    var s=document.createElement('section');s.id=aid;
+    var h=document.createElement('h2');h.textContent=title;
+    var d=document.createElement('p');d.className='date';d.textContent=date;
+    var f=document.createElement('div');f.className='frame';
+    var ifr=document.createElement('iframe');
+    ifr.title=title;ifr.loading='lazy';
+    ifr.dataset.src='https://drive.google.com/embeddedfolderview?id='+id+'#grid';
+    f.appendChild(ifr);
+    var o=document.createElement('a');o.className='open';o.target='_blank';o.rel='noopener';
+    o.href='https://drive.google.com/drive/folders/'+id;o.textContent='open folder in Drive';
+    s.appendChild(h);s.appendChild(d);s.appendChild(f);s.appendChild(o);drops.appendChild(s);
+  });
+
+  /* Lazy loading: a folder embed loads only when it is within ~1 screen of the viewport. */
+  var frames=[].slice.call(document.querySelectorAll('iframe[data-src]'));
+  function load(el){el.src=el.dataset.src;el.removeAttribute('data-src')}
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){load(e.target);io.unobserve(e.target)}});
+    },{rootMargin:'800px 0px'});
+    frames.forEach(function(f){io.observe(f)});
+  }else{frames.forEach(load)}
+
+  var up=document.getElementById('up');
+  window.addEventListener('scroll',function(){up.classList.toggle('show',window.scrollY>800)},{passive:true});
+  up.addEventListener('click',function(){window.scrollTo({top:0})});
+})();
+</script>
+</body>
+</html>
